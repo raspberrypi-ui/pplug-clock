@@ -173,6 +173,7 @@ static void draw_face (ClockPlugin *clk, int hr, int min)
     // copy the surface to the image
     g_object_ref_sink (clk->clock_ana);
     gtk_image_set_from_surface (GTK_IMAGE (clk->clock_ana), surface);
+    cairo_surface_destroy (surface);
 
     cairo_destroy (cr);
 }
